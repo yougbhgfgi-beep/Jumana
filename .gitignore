@@ -3,3 +3,15 @@ dist/
 .DS_Store
 *.local
 .vite/
+.vercel
+wa_*
+WhatsApp*
+*.mpeg
+*.ogg
+01.Bataminak.mp3
+index*.html
+preview*.html
+*- Copy*
+*_copy*
+src_copy/
+src - Copy/
