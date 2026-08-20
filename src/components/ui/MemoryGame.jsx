@@ -40,7 +40,7 @@ export default function MemoryGame() {
         <section className="py-10 relative z-10 bg-slate-900/50 backdrop-blur-sm border-y border-slate-800/50">
             <div className="max-w-lg mx-auto px-4 text-center">
                 <h2 className="text-2xl font-bold mb-3 text-rose-300 drop-shadow-md">لعبة الهدايا 🎁</h2>
-                <p className="text-slate-300 mb-6 text-sm font-medium">وصل كل زوجين ببعض عشان تشوفي مفاجأتك يا أيات 🎂❤️</p>
+                <p className="text-slate-300 mb-6 text-sm font-medium">وصل كل زوجين ببعض عشان تشوفي مفاجأتك يا جومانه 🎂❤️</p>
                 
                 <div className="grid grid-cols-3 gap-3 justify-center max-w-sm mx-auto">
                     {cards.map((card, i) => {
@@ -63,9 +63,9 @@ export default function MemoryGame() {
                     <div className="fixed inset-0 z-[130] flex items-center justify-center bg-black/90 backdrop-blur-md p-4 animate-fade-in">
                         <div className="bg-slate-900/90 border border-rose-500/50 p-6 rounded-3xl shadow-[0_0_60px_rgba(225,29,72,0.5)] text-center max-w-sm transform scale-110">
                             <div className="text-5xl mb-4 animate-bounce">🎉🎂</div>
-                            <h3 className="text-2xl font-bold text-rose-400 mb-4 font-script">happy birthday Ayat!</h3>
+                            <h3 className="text-2xl font-bold text-rose-400 mb-4 font-script">happy birthday Jumana!</h3>
                             <p className="text-sm text-slate-200 leading-relaxed font-medium mb-6">
-                                مبروك يا أيات! 🎉 أنتي تستاهلي أحسن حاجة في الدنيا.. كل سنة وأنتي طيبة يا نور عيني 🎂❤️
+                                مبروك يا جومانه! 🎉 أنتي تستاهلي أحسن حاجة في الدنيا.. كل سنة وأنتي طيبة يا نور عيني 🎂❤️
                             </p>
                             <button onClick={() => {
                               setWon(false);

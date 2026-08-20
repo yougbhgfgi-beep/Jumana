@@ -11,7 +11,7 @@ export default function PoemSection() {
                         <span key={i}>{line}<br/></span>
                     ))}
                 </h2>
-                <p className="text-sm text-slate-400 font-medium mt-3">- كلمات من القلوب لصاحبتها -</p>
+                <p className="text-sm text-slate-400 font-medium mt-3">- كلمات من القلب لحبيبته -</p>
             </div>
         </section>
     );

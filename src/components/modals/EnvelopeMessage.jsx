@@ -46,7 +46,7 @@ export default function EnvelopeMessage({ onClose }) {
                         ))}
                     </div>
                     <div className="mt-6 flex justify-center pb-2">
-                        <button onClick={onClose} className="bg-gradient-to-r from-rose-500 to-indigo-600 text-white px-8 py-2 rounded-full shadow-[0_0_30px_rgba(244,63,94,0.5)] hover:scale-110 transition-transform font-bold text-sm border border-white/20">بحبك يا أيات 🎂❤️</button>
+                        <button onClick={onClose} className="bg-gradient-to-r from-rose-500 to-indigo-600 text-white px-8 py-2 rounded-full shadow-[0_0_30px_rgba(244,63,94,0.5)] hover:scale-110 transition-transform font-bold text-sm border border-white/20">بحبك يا جومانه 🎂❤️</button>
                     </div>
                 </div>
             )}

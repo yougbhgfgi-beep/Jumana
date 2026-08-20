@@ -12,7 +12,7 @@ export default function PromiseSection() {
                     </div>
                     <h2 className="text-xl font-bold mb-3 text-rose-300 drop-shadow-md">وعد من {GIVER_NAME} 💍</h2>
                     <p className="text-sm text-slate-300 leading-relaxed font-medium">
-                        "بوعدك يا أيات إني هفضل صاحبتك للأبد.. بوعدك إني هفضل أحبك أكتر من اليوم اللي قبله، وأكون دايماً جنبك في عز تعبك وفرحك.. لأنك مش بس صاحبتي، أنتي كل عيلتي وكل دنيتي."
+                        "بوعدك يا جومانه إني هفضل أحبك للأبد.. بوعدك إني هفضل أحبك أكتر من اليوم اللي قبله، وأكون دايماً جنبك في عز تعبك وفرحك.. لأنك مش بس حبيبتي، أنتي كل عيلتي وكل دنيتي."
                     </p>
                     <div className="mt-4 pt-4 border-t border-slate-700/50 font-script text-lg text-rose-400">
                         Best Friends Forever 🎂

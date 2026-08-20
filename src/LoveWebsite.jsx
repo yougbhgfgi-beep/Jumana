@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { LOVE_START_DATE, PLAYLIST, LOVE_MESSAGES, RECEIVER_NAME, PASSWORD_DAY, PASSWORD_MONTH, PASSWORD_YEAR, LOGIN_ERROR, LOGIN_BUTTON, LOGIN_TITLE, LOGIN_HINT } from "./utils/constants";
+import { LOVE_START_DATE, PLAYLIST, LOVE_MESSAGES, RECEIVER_NAME, PASSWORD, LOGIN_ERROR, LOGIN_BUTTON, LOGIN_TITLE, LOGIN_HINT } from "./utils/constants";
 import { playBeep } from "./utils/audio";
 import Heart from "./components/icons/Heart";
 import BackgroundHearts from "./components/background/BackgroundHearts";
@@ -23,9 +23,7 @@ import SecretPopup from "./components/modals/SecretPopup";
 export default function LoveWebsite() {
     const [isLoading, setIsLoading] = useState(true);
     const [isLogged, setIsLogged] = useState(false);
-    const [passDay, setPassDay] = useState("");
-    const [passMonth, setPassMonth] = useState("");
-    const [passYear, setPassYear] = useState("");
+    const [password, setPassword] = useState("");
     const [showLetter, setShowLetter] = useState(false);
     const [showSecret, setShowSecret] = useState(false);
     const [showFinalScene, setShowFinalScene] = useState(false);
@@ -35,6 +33,17 @@ export default function LoveWebsite() {
     const [clickHearts, setClickHearts] = useState([]);
     const audioRef = useRef(null);
     const [currentSongIndex, setCurrentSongIndex] = useState(0);
+
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            if (audioRef.current) {
+                audioRef.current.play().then(() => {
+                    setIsPlaying(true);
+                }).catch(e => console.log("Audio autoplay blocked", e));
+            }
+        }, 1000);
+        return () => clearTimeout(timer);
+    }, []);
 
     useEffect(() => {
         if (isLogged && isPlaying && audioRef.current) {
@@ -77,7 +86,7 @@ export default function LoveWebsite() {
     useEffect(() => {
         const interval = setInterval(() => {
             const now = new Date();
-            const birthDate = new Date("2007-08-29T00:00:00");
+            const birthDate = new Date("2011-09-08T00:00:00");
             let years = now.getFullYear() - birthDate.getFullYear();
             let months = now.getMonth() - birthDate.getMonth();
             let days = now.getDate() - birthDate.getDate();
@@ -102,7 +111,7 @@ export default function LoveWebsite() {
     }, []);
 
     const handleLogin = () => {
-        if (passDay === PASSWORD_DAY && passMonth === PASSWORD_MONTH && passYear === PASSWORD_YEAR) {
+        if (password.toLowerCase() === PASSWORD) {
             setIsLogged(true);
             setTimeout(() => {
                 if (audioRef.current) {
@@ -181,36 +190,14 @@ export default function LoveWebsite() {
                     <h1 className="text-xl font-extrabold mb-2 font-sans tracking-tight text-white drop-shadow-2xl">{LOGIN_TITLE}</h1>
                     <p className="text-slate-300 mb-4 font-medium text-xs">{LOGIN_HINT}</p>
                     
-                    <div className="flex gap-2 mb-5">
-                        <div className="relative flex-1">
+                    <div className="mb-5">
+                        <div className="relative">
                             <input
                                 type="password"
-                                placeholder="يوم"
-                                maxLength={2}
-                                value={passDay}
-                                onChange={(e) => setPassDay(e.target.value)}
-                                className="fancy-input w-full p-3 rounded-2xl text-white placeholder-slate-400 text-center text-sm outline-none shadow-inner"
-                            />
-                        </div>
-                        <div className="flex items-center text-slate-500 text-lg font-bold">/</div>
-                        <div className="relative flex-1">
-                            <input
-                                type="password"
-                                placeholder="شهر"
-                                maxLength={2}
-                                value={passMonth}
-                                onChange={(e) => setPassMonth(e.target.value)}
-                                className="fancy-input w-full p-3 rounded-2xl text-white placeholder-slate-400 text-center text-sm outline-none shadow-inner"
-                            />
-                        </div>
-                        <div className="flex items-center text-slate-500 text-lg font-bold">/</div>
-                        <div className="relative flex-1">
-                            <input
-                                type="password"
-                                placeholder="سنة"
-                                maxLength={4}
-                                value={passYear}
-                                onChange={(e) => setPassYear(e.target.value)}
+                                placeholder="اكتب كلمة السر"
+                                value={password}
+                                onChange={(e) => setPassword(e.target.value)}
+                                onKeyDown={(e) => e.key === 'Enter' && handleLogin()}
                                 className="fancy-input w-full p-3 rounded-2xl text-white placeholder-slate-400 text-center text-sm outline-none shadow-inner"
                             />
                         </div>
@@ -298,7 +285,7 @@ export default function LoveWebsite() {
 
             <section className="py-10 text-center px-4 relative z-10">
                 <h2 className="text-lg font-bold mb-2 text-rose-300 drop-shadow-md">من يوم ما اتولدتِ وأنتِ نور عيني 🎂✨</h2>
-                <p className="text-xs text-slate-400 mb-6 font-medium">📅 تاريخ ميلادك: <span className="text-rose-400 font-bold">29 / 8 / 2007</span></p>
+                <p className="text-xs text-slate-400 mb-6 font-medium">📅 تاريخ ميلادك: <span className="text-rose-400 font-bold">8 / 9 / 2011</span></p>
                 <div className="flex flex-wrap justify-center gap-3 max-w-lg mx-auto">
                     <TimeBox label="سنين" value={timeTogether.years} />
                     <TimeBox label="شهور" value={timeTogether.months} />
@@ -307,11 +294,11 @@ export default function LoveWebsite() {
                     <TimeBox label="دقائق" value={timeTogether.minutes} />
                     <TimeBox label="ثواني" value={timeTogether.seconds} />
                 </div>
-                <p className="text-[10px] text-slate-500 mt-4">من 29/8/2007 لحد النهاردة 🤍</p>
+                <p className="text-[10px] text-slate-500 mt-4">من 8/9/2011 لحد النهاردة 🤍</p>
             </section>
 
             <footer className="py-10 text-center border-t border-slate-800/50 relative z-10">
-                <p className="text-lg font-script text-rose-400 mb-6 px-4 italic drop-shadow-lg">Happy Birthday Ayat 🎂</p>
+                <p className="text-lg font-script text-rose-400 mb-6 px-4 italic drop-shadow-lg">Happy Birthday Jumana 🎂</p>
                 <button onClick={() => setShowFinalScene(true)} className="glow-btn bg-gradient-to-br from-rose-600 via-purple-600 to-indigo-700 text-white px-8 py-3 rounded-full text-sm font-bold hover:scale-110 transition-all shadow-[0_0_30px_rgba(225,29,72,0.6)] active:scale-95 border-2 border-rose-300/30 relative overflow-hidden group">
                    <span className="relative z-10">المفاجأة الأخيرة 🎁✨</span>
                 </button>

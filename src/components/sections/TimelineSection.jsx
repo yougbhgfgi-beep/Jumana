@@ -10,8 +10,8 @@ export default function TimelineSection() {
                     <div key={i} className="flex mb-10 flex-col items-start group pl-12 relative">
                         <div className="z-10 bg-rose-500 w-6 h-6 rounded-full border-3 border-slate-900 shadow-[0_0_15px_rgba(225,29,72,0.5)] absolute left-3.5 top-0 group-hover:scale-125 transition-transform"></div>
                         <div className="w-full mb-2">
-                            <div className="w-40 h-52 rounded-2xl overflow-hidden shadow-2xl border-4 border-slate-800 bg-slate-900 shadow-[0_0_30px_rgba(0,0,0,0.6)]">
-                                <img src={item.img} className="w-full h-full object-cover opacity-90" alt="Memory" />
+                            <div className="w-full rounded-2xl overflow-hidden shadow-2xl border-4 border-slate-800 bg-slate-900 shadow-[0_0_30px_rgba(0,0,0,0.6)]">
+                                <img src={item.img} className="w-full h-auto object-cover opacity-90" alt="Memory" />
                             </div>
                         </div>
                         <div className="bg-slate-900/60 backdrop-blur-md p-4 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.5)] border border-slate-700/50 w-full mt-2">

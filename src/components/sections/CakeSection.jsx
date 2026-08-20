@@ -20,8 +20,8 @@ export default function CakeSection() {
     return (
         <section className="py-16 relative z-10 overflow-hidden">
             <div className="max-w-md mx-auto px-4 text-center">
-                <h2 className="text-2xl font-bold mb-2 text-rose-300 drop-shadow-md">18 سنة من النور ✨🎂</h2>
-                <p className="text-xs text-slate-400 mb-8">نفسي أشوفك فرحانة دايمًا يا أيات 🥺❤️</p>
+                <h2 className="text-2xl font-bold mb-2 text-rose-300 drop-shadow-md">14 سنة من النور ✨🎂</h2>
+                <p className="text-xs text-slate-400 mb-8">نفسي أشوفك فرحانة دايمًا يا جومانه 🥺❤️</p>
 
                 <div className="relative inline-block">
                     {/* Glow behind cake */}
@@ -161,8 +161,8 @@ export default function CakeSection() {
                             );
                         })}
 
-                        {/* "18" text on cake */}
-                        <text x="200" y="268" textAnchor="middle" fill="white" fontSize="18" fontWeight="bold" fontFamily="sans-serif" opacity="0.6">18</text>
+                        {/* "14" text on cake */}
+                        <text x="200" y="268" textAnchor="middle" fill="white" fontSize="18" fontWeight="bold" fontFamily="sans-serif" opacity="0.6">14</text>
                     </svg>
                 </div>
 
@@ -177,7 +177,7 @@ export default function CakeSection() {
                     <div className="mt-6 animate-fade-in">
                         <p className="text-lg font-bold text-rose-300 drop-shadow-lg mb-2">❤️</p>
                         <p className="text-sm text-slate-300 leading-relaxed max-w-xs mx-auto">
-                            كل سنة وأنتِ طيبة يا أيات 🎂❤️<br/>
+                            كل سنة وأنتِ طيبة يا جومانه 🎂❤️<br/>
                             ربنا يخليكي ويحقق كل أمنياتك 🥺✨
                         </p>
                         <div className="mt-4 flex justify-center gap-1">

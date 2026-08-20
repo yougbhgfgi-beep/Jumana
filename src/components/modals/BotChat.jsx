@@ -8,7 +8,7 @@ export default function BotChat() {
         if (saved) {
             try { return JSON.parse(saved); } catch(e) {}
         }
-        return [{ id: 1, text: "يا أيات يا أحلى بنت 🎂❤️.. كل سنة وأنتي طيبة! كنت لسة بفكر فيكي!", sender: "bot", time: new Date().toLocaleTimeString('ar-EG', {hour:'2-digit', minute:'2-digit'}) }];
+        return [{ id: 1, text: "يا جومانه يا أحلى بنت 🎂❤️.. كل سنة وأنتي طيبة! كنت لسة بفكر فيكي!", sender: "bot", time: new Date().toLocaleTimeString('ar-EG', {hour:'2-digit', minute:'2-digit'}) }];
     });
     const [input, setInput] = useState("");
     const [isTyping, setIsTyping] = useState(false);
@@ -72,9 +72,9 @@ export default function BotChat() {
                             <button onClick={() => setIsOpen(false)} className="text-white hover:text-slate-200 p-1">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m15 18-6-6 6-6"/></svg>
                             </button>
-                            <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center text-rose-600 font-bold overflow-hidden border-2 border-white/50 text-xs">ز</div>
+                            <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center text-rose-600 font-bold overflow-hidden border-2 border-white/50 text-xs">ي</div>
                             <div>
-                                <h3 className="font-bold text-sm leading-tight">زينب 💖</h3>
+                                <h3 className="font-bold text-sm leading-tight">يحيي 💖</h3>
                                 <p className="text-[10px] text-rose-200">{isTyping ? "يكتب الآن..." : "متصل الآن"}</p>
                             </div>
                         </div>
